@@ -1,0 +1,7 @@
+{
+  "title": "弱模型狂飙11.5分，Google靠的不是模型",
+  "author": "资产即将过亿",
+  "digest": "模型权重完全冻结、零外部标注，Harness² 让弱模型 GLM-5 一步优化 +11.5 分反超 Gemini 3.5 Flash。它拆解了当下三大流派 harness 的共同死穴，并给出可照着造的最小骨架。",
+  "cover": "assets/封面.jpg",
+  "images": {"hero": "assets/首图.jpg", "fig0": "assets/配图1.png", "fig1": "assets/配图2.png", "fig2": "assets/配图3.png", "fig3": "assets/配图4.png", "fig4": "assets/配图5.png", "fig5": "assets/配图6.png", "fig6": "assets/配图7.png", "fig7": "assets/配图8.png", "fig8": "assets/配图9.png"}
+}
