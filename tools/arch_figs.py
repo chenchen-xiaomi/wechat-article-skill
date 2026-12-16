@@ -33,7 +33,7 @@ def save(name,svg):
 # OpenClaw hub
 s=head("OpenClaw","核心：一个 Gateway 管所有入口 · 文件就是 Agent 本人","#f87171")
 cx,cy=800,590
-nodes=[("微信 / Telegram",["24+ 渠道汇入一个进程"]),("Slack / Discord",["团队入口 · 群聊机器人"]),("Web UI / CLI",["管理台 · 调试 · 配置"]),("任意模型",["Claude · DeepSeek 随便换"]),("工具 / Skill",["exec · 浏览器 · 消息发送"]),("文件记忆",["SOUL · AGENTS · MEMORY.md"])]
+nodes=[("微信 / Telegram",["24+ 渠道汇入一个进程"]),("Slack / Discord",["团队入口 · 群聊机器人"]),("Web UI / CLI",["管理台 · 调试 · 配置"]),("任意模型",["Claude · DeepSeek 任选"]),("工具 / Skill",["exec · 浏览器 · 消息发送"]),("文件记忆",["SOUL · AGENTS"])]
 for i,(t,b) in enumerate(nodes):
     a=math.radians(i*60-90); x=int(cx+550*math.cos(a))-200; y=int(cy+300*math.sin(a))-82
     s+=f'<line x1="{cx}" y1="{cy}" x2="{x+200}" y2="{y+82}" stroke="#6ee7b7" stroke-width="3" stroke-dasharray="8 7" opacity=".85"/>'
@@ -41,7 +41,7 @@ for i,(t,b) in enumerate(nodes):
 s+=f'''<circle cx="{cx}" cy="{cy}" r="200" fill="url(#glow)"/><g filter="url(#sh)"><circle cx="{cx}" cy="{cy}" r="180" fill="url(#acc)"/>
 <text x="{cx}" y="{cy-46}" text-anchor="middle" font-size="54" font-weight="bold" fill="#fff">Gateway</text>
 <text x="{cx}" y="{cy+12}" text-anchor="middle" font-size="35" fill="#ecfdf5">单进程控制面</text>
-<text x="{cx}" y="{cy+62}" text-anchor="middle" font-size="31" fill="#d1fae5">会话 · 调度 · 鉴权 · 插件</text></g>'''
+<text x="{cx}" y="{cy+62}" text-anchor="middle" font-size="27" fill="#d1fae5">会话·调度·鉴权·插件</text></g>'''
 s+=bottom(["开源自托管 · 近40万星","记忆=Markdown文件","混合检索70%向量+30%关键词"],
  ["全渠道常驻 · 心跳主动干活","任意模型 · 子Agent并行","文件/命令/浏览器全权限"],
  ["数据不出自己机器","记忆透明可审计可备份"],
@@ -76,7 +76,7 @@ s+='<text x="522" y="570" font-size="88" fill="#6ee7b7">›</text>'
 s+=card(585,320,430,440,"Secure VM",["每人一台专属云电脑","浏览器 · 文件 · 定时任务","关掉 App 后台继续干","目标推进完回来汇报"],"#60a5fa",32)
 s+='<text x="1037" y="570" font-size="88" fill="#6ee7b7">›</text>'
 s+=card(1100,320,430,440,"Sentinel 守门员",["出网动作逐一审查","凭据保险库 Agent 不可读","每一步动作可审计","记忆可看可删可遗忘"],"#f87171",32)
-s+=card(330,805,940,150,"小企业连接器生态",["Shopify · QuickBooks · Canva · Slack · Zoom · 社媒商业账号"],"#60a5fa",30)
+s+=card(330,805,940,150,"小企业连接器生态",["Shopify · QuickBooks · Canva · Slack · 社媒账号"],"#60a5fa",30)
 s+=bottom(["2026.9发布 · 免费起步","Power $20 / Maximum $100","专推小企业版"],
  ["评论回复123条店主审核","竞品监测每周省5小时","后台常驻推进目标"],
  ["批准流最懂中小企业","零部署零运维"],
