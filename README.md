@@ -13,3 +13,15 @@
 | 日期 | 标题 | 目录 |
 |---|---|---|
 | 2026-12-15 | Claude Code、Codex、pi吵翻了天，Google这一招凭什么让弱模型狂飙11.5分？ | `articles/harness2/` |
+
+## 本地推送工具
+
+在自己电脑上把 GitHub 最新版文章推到公众号草稿箱：
+
+```bash
+git clone https://github.com/chenchen-xiaomi/wechat-article-skill.git
+cd wechat-article-skill
+WECHAT_APPID=xxx WECHAT_SECRET=yyy python3 tools/push_draft.py harness2
+```
+
+脚本自动 `git pull` 拉最新版 → 自检标题/摘要/正文长度 → 上传封面与配图 → 推送草稿。需把本机公网 IP 加入公众号后台 IP 白名单；凭证只从环境变量读。
